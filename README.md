@@ -32,7 +32,7 @@ NanoFetch is an intelligent Python tool that fetches and summarizes research pap
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/yourusername/nanofetch.git
+   git clone https://github.com/AhmedKadiwala/Nano_Fetch
    cd nanofetch
    ```
 
